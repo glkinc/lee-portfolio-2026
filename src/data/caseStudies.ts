@@ -171,6 +171,11 @@ export interface CaseImage {
 
 export interface CaseStudy {
   slug: string;
+  /**
+   * Keep the case study in the code but leave it off the site: no card, no
+   * page or route, not in next/previous navigation, sitemap or SEO data.
+   */
+  hidden?: boolean;
   number: string;
   category: string;
   /** Icon shown in the category pill (an SVG, tinted by the text colour). */
@@ -247,9 +252,10 @@ const img = (
   note,
 });
 
-export const caseStudies: CaseStudy[] = [
+const allCaseStudies: CaseStudy[] = [
   {
     slug: "priceline",
+    hidden: true,
     number: "01",
     category: "Agentic design",
     icon: iconCode,
@@ -2360,6 +2366,9 @@ export const caseStudies: CaseStudy[] = [
     },
   },
 ];
+
+/** The published case studies, in order (hidden ones left out). */
+export const caseStudies = allCaseStudies.filter((c) => !c.hidden);
 
 export const getCaseStudy = (slug: string) =>
   caseStudies.find((c) => c.slug === slug);
