@@ -26,7 +26,7 @@ export function CaseStudies({ onOpen }: Props) {
             </h2>
             <p className="heading-lg">Design systems, products and things I've made</p>
             <p className="body-md">
-              Selected case studies in UX, UI and design systems for brands including Priceline and BMO (Blue Rewards). I
+              Selected case studies in UX, UI and design systems for brands including BMO (Blue Rewards). I
               design scalable, consistent product experiences, connecting strategy, interaction and visual design with
               front-end know-how.
             </p>

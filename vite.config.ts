@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  // Set BASE_PATH=/lee-portfolio-2026/ for GitHub Pages; defaults to the domain root.
+  // Served from the domain root; set BASE_PATH (e.g. /repo-name/) only to host under a sub-path.
   base: process.env.BASE_PATH || "/",
   plugins: [react(), tailwindcss()],
   build: {
