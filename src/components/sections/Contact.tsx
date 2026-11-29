@@ -91,8 +91,8 @@ export function Contact() {
           </div>
         </div>
 
-        {/* Phones: studio line first, then copyright, centred. Desktop: copyright left, studio right. */}
-        <div className="flex flex-col-reverse items-center gap-4 md:flex-row md:justify-between">
+        {/* Phones: studio line first, then copyright, left-aligned. Desktop: copyright left, studio right. */}
+        <div className="flex flex-col-reverse items-start gap-4 md:flex-row md:items-center md:justify-between">
           <p className="body-md">
             <span suppressHydrationWarning>©{year}</span> {site.name}. All Rights Reserved.
           </p>
